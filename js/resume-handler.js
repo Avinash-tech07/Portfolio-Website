@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Create a temporary anchor element
       const link = document.createElement('a');
-      link.href = 'assets/Avinash_Kumar_Sharma_Resume_.pdf'; // Path to your PDF
+      link.href = 'assets/Avinash_Kumar_Sharma_Resume_'; // Path to your PDF
       link.download = 'Avinash_kumar_Sharma_Resume_.pdf';    // The name the downloaded file will have
 
       // Append, click, and remove the link
